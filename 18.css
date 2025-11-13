@@ -1,0 +1,12 @@
+.list-group-item:not(.active):hover {
+      background-color: #0d6efd; /* Синий цвет Bootstrap primary */
+      color: white;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    /* При наведении изменяем цвет бейджа */
+    .list-group-item:not(.active):hover .badge {
+      background-color: #ffffff;
+      color: #0d6efd;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
